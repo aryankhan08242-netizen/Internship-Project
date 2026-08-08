@@ -72,7 +72,7 @@ public:
             cout << "Enter the amount = ";
             cin >> amount;
             Balance += amount;
-            Transaction t(1,"Deposite",amount);
+            Transaction t(101,"Deposite",amount);
             transactions.push_back(t);
             cout<<endl;
             cout<<"Your Bank Balance = "<<Balance<<endl;
@@ -95,11 +95,11 @@ public:
             if (amount <= Balance)
             {
                 Balance -= amount;
-                Transaction t(2,"Withdraw",Balance);
+                Transaction t(102,"Withdraw",Balance);
                 
                 transactions.push_back(t);
                 cout<<endl;
-                cout<<"Your Current Bank Balance = "<<Balance;
+                cout<<"Your Current Bank Balance = "<<Balance<<endl;
             }
             else{
                 cout << "Insufficient Funds " << endl;
